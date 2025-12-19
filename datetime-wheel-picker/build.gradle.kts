@@ -20,7 +20,7 @@ publishing {
     mavenLocal()
     maven {
       name = "GitHubPackages"
-      url = URI("https://maven.pkg.github.com/trainingdeveloperpro/compose-datetime-wheel-picker")
+      url = URI("https://maven.pkg.github.com/MangalaLabs/compose-datetime-wheel-picker")
       credentials {
         username = gradleLocalProperties(rootDir, providers).getProperty("GITHUB_ACTOR")
         password = gradleLocalProperties(rootDir, providers).getProperty("GITHUB_TOKEN")
